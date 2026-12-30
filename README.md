@@ -1,6 +1,6 @@
 
 # OrderMe
-[OrderMe](http://orderme.caiupi.com) is a prototype web application used for thesis university work.
+OrderMe is a prototype web application used for thesis university work.
 
 Order me represent a web application based on CakePhp that organizes the orders placed by customers in the restaurant.<br>
 Using a device with a browser, connected to the web, the customer can read the menu (of a restorant) without signing up on the application.<br>
@@ -10,7 +10,6 @@ The user with admin role is able to see all the users’ reservations and orders
 Doc folder there is the database and the result of this work.<br>
 
 -Doc folder there is the database and the result of this work.
-Then visit `http://orderme.caiupi.com` to see the welcome page.
 
 
 
